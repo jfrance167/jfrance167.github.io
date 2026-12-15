@@ -719,6 +719,10 @@ h1 em,
   color: var(--slate-400);
 }
 
+.project-index {
+  margin-top: 1.5rem;
+}
+
 .project-link {
   display: flex;
   justify-content: space-between;
